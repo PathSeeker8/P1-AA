@@ -2,6 +2,10 @@
 
 Submission of my project 1 on asymptotic analysis.
 
+## Execution Commands
+- Main Script: python3 Project1_RM.py
+- Test Script: python3 Project1_RM_test.py OR python3 -m unittest Project1_RM_test.py
+
 ## Directions
 
 Project1_RM:
